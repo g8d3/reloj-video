@@ -1,0 +1,6 @@
+clock/seg-*.ts
+clock/live.m3u8
+clock/video*.mp4
+clock/frame.png
+clock/tmp.mp4
+*.png
